@@ -29,7 +29,7 @@ const NAV_ITEMS: NavItem[] = [
   { label: "Giới thiệu", href: "/about", exact: false },
   { label: "Khóa học", href: "/courses", hasDropdown: true },
   { label: "Dự án học viên", href: "/#projects", exact: false },
-  { label: "Community", href: "/#community", exact: false },
+  { label: "Community", href: "https://community.datawithly.com", external: true },
   { label: "Blog", href: "/blog", exact: false },
 ];
 
